@@ -1,0 +1,6 @@
+{
+  "name": "AgriConnect AI",
+  "description": "Connected agriculture and rural business ecosystem for farmers, buyers, transporters, specialists, and AI-assisted agronomy.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
